@@ -22,8 +22,8 @@
 - [gpt-researcher](https://github.com/assafelovic/gpt-researcher) — Autonomous agent that runs deep research on any topic and outputs a cited report. `deep-research`
 - [claude-skills](https://github.com/alirezarezvani/claude-skills) — Large skill collection including a literature-review, grants, and deep-research stack. `all-in-one`
 - [deep-research](https://github.com/dzhng/deep-research) — Minimal iterative deep-research agent that is small and easy to hack on. `deep-research`
-- [AI-Scientist](https://github.com/SakanaAI/AI-Scientist) — End-to-end automated discovery covering literature review, experiments, writing, and review. `autonomous-science`
 - [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) — Codex-native sibling with a human-in-the-loop research flow. `all-in-one`
+- [AI-Scientist](https://github.com/SakanaAI/AI-Scientist) — End-to-end automated discovery covering literature review, experiments, writing, and review. `autonomous-science`
 - [AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) — Self-evolving research from idea to conference-ready paper with real literature and sandboxed experiments. `autonomous-science`
 - [open_deep_research](https://github.com/langchain-ai/open_deep_research) — Open deep-research reference implementation from LangChain. `deep-research`
 - [paper-qa](https://github.com/Future-House/paper-qa) — High-accuracy retrieval system for scientific papers whose answers always cite sources. `paper-qa-rag`
@@ -44,8 +44,8 @@
 - [academic-paper-skills](https://github.com/lishix520/academic-paper-skills) — Planning and writing skills with quality checkpoints for systematic paper writing. `all-in-one`
 - [Awesome-Auto-Research-Tools](https://github.com/handsome-rich/Awesome-Auto-Research-Tools) — Automated tools for search, reading, experiments, and code generation. `awesome-lists`
 - [dr-claw](https://github.com/OpenLAIR/dr-claw) — Research workbench with multiple AI-assistant personas. `all-in-one`
-- [ASReview](https://github.com/asreview/asreview) — Active-learning screener that ranks papers to cut systematic-review screening time. `systematic-review`
 - [qinyan-academic-skills](https://github.com/LeonChaoX/qinyan-academic-skills) — Multilingual library of installable AI-agent skills across disciplines. `all-in-one`
+- [ASReview](https://github.com/asreview/asreview) — Active-learning screener that ranks papers to cut systematic-review screening time. `systematic-review`
 - [ScienceClaw](https://github.com/beita6969/ScienceClaw) — Self-evolving AI research colleague with a large skill library. `all-in-one`
 - [SurveyX](https://github.com/IAAR-Shanghai/SurveyX) — Automated generation of academic survey papers from a topic. `deep-research`
 - [paperetl](https://github.com/neuml/paperetl) — ETL pipeline that loads medical and scientific papers into structured stores. `pdf-extraction`
@@ -53,8 +53,8 @@
 - [awesome-ai-auto-research](https://github.com/worldbench/awesome-ai-auto-research) — Survey of AI approaches to automated research. `awesome-lists`
 - [opendraft](https://github.com/federicodeponte/opendraft) — Free and open-source AI paper writer where many agents collaborate on long drafts. `deep-research`
 - [openpaper](https://github.com/khoj-ai/openpaper) — Research-library workbench with a grounded, citation-aware review assistant. `paper-qa-rag`
-- [semanticscholar](https://github.com/danielnsilva/semanticscholar) — Python client for the Semantic Scholar APIs. `citation-graphs`
 - [agent-research-skills](https://github.com/lingzhi227/agent-research-skills) — Claude Code skills for systematic literature review with citation-validation scripts. `all-in-one`
+- [semanticscholar](https://github.com/danielnsilva/semanticscholar) — Python client for the Semantic Scholar APIs. `citation-graphs`
 - [ArxivDigest](https://github.com/AutoLLM/ArxivDigest) — Personalized daily arXiv digest with relevancy scoring and email delivery. `citation-graphs`
 - [scipdf_parser](https://github.com/titipata/scipdf_parser) — Python parser for scientific PDFs that extracts content and figures. `pdf-extraction`
 - [Awesome-LLM-Scientific-Discovery](https://github.com/HKUST-KnowComp/Awesome-LLM-Scientific-Discovery) — Survey list of language models in scientific discovery. `awesome-lists`

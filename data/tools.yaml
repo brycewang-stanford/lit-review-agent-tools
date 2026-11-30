@@ -16,8 +16,8 @@
   editor_pick: true
   why: "The most complete research→paper pipeline for Claude Code, and the only pick with citation integrity gates that cross-check three sources."
   caveat: "Its CC-BY-NC-4.0 licence forbids commercial use — a real constraint the star count hides. It also assumes you work inside Claude Code; there is no library to import."
-  stars: 58223
-  pushed_at: 2026-11-23
+  stars: 59119
+  pushed_at: 2026-11-30
   archived: false
   license: CC-BY-NC-4.0
   language: Python
@@ -30,8 +30,8 @@
   category: all-in-one
   stage: [search, synthesize, cite-check, write, review]
   added: 2026-07-26
-  stars: 14964
-  pushed_at: 2026-11-06
+  stars: 15274
+  pushed_at: 2026-11-26
   archived: false
   license: CC-BY-NC-4.0
   language: Python
@@ -44,7 +44,7 @@
   category: all-in-one
   stage: [write]
   added: 2026-07-26
-  stars: 8515
+  stars: 8693
   pushed_at: 2026-06-23
   archived: false
   license: MIT
@@ -58,8 +58,8 @@
   category: all-in-one
   stage: [search, synthesize, write]
   added: 2026-07-26
-  stars: 30327
-  pushed_at: 2026-11-23
+  stars: 30684
+  pushed_at: 2026-11-30
   archived: false
   license: MIT
   language: Python
@@ -72,7 +72,7 @@
   category: all-in-one
   stage: [write]
   added: 2026-07-26
-  stars: 1502
+  stars: 1515
   pushed_at: 2026-01-04
   archived: false
   license: MIT
@@ -86,7 +86,7 @@
   category: all-in-one
   stage: [search, read, synthesize, write]
   added: 2026-07-26
-  stars: 1201
+  stars: 1206
   pushed_at: 2026-11-11
   archived: false
   license: custom
@@ -100,7 +100,7 @@
   category: all-in-one
   stage: [search, synthesize, write]
   added: 2026-07-26
-  stars: 1033
+  stars: 1034
   pushed_at: 2026-11-23
   archived: false
   license: MIT
@@ -114,7 +114,7 @@
   category: all-in-one
   stage: [search, synthesize, write]
   added: 2026-07-26
-  stars: 1062
+  stars: 1081
   pushed_at: 2026-07-20
   archived: false
   license: MIT
@@ -128,7 +128,7 @@
   category: all-in-one
   stage: [search, synthesize, cite-check]
   added: 2026-07-26
-  stars: 476
+  stars: 484
   pushed_at: 2026-02-27
   archived: false
   license: none
@@ -142,8 +142,8 @@
   category: all-in-one
   stage: [search, cite-check, write]
   added: 2026-07-26
-  stars: 397
-  pushed_at: 2026-11-23
+  stars: 408
+  pushed_at: 2026-11-30
   archived: false
   license: MIT
   language: Python
@@ -161,7 +161,7 @@
   editor_pick: true
   why: "Best-in-class for turning a topic into a cited, Wikipedia-style long article, with published research behind the two-stage approach."
   caveat: "It writes a *survey*, not a systematic review — there is no screening, no PRISMA trail, no reproducible inclusion criteria. Needs an LLM key plus a search backend, and has not been pushed to in over three months."
-  stars: 31935
+  stars: 31982
   pushed_at: 2025-09-30
   archived: false
   license: MIT
@@ -178,8 +178,8 @@
   editor_pick: true
   why: "The most reliable general-purpose 'go research this' agent, and the least academic-specific — useful when your question spans grey literature and the web."
   caveat: "Web-first, so coverage of paywalled and indexed scholarly databases is weaker than a dedicated OpenAlex/PubMed client. Requires both an LLM key and a search API."
-  stars: 30875
-  pushed_at: 2026-11-22
+  stars: 31005
+  pushed_at: 2026-11-28
   archived: false
   license: Apache-2.0
   language: Python
@@ -192,7 +192,7 @@
   category: deep-research
   stage: [search, synthesize]
   added: 2026-07-26
-  stars: 19919
+  stars: 19950
   pushed_at: 2026-04-11
   archived: false
   license: MIT
@@ -206,7 +206,7 @@
   category: deep-research
   stage: [search, synthesize]
   added: 2026-07-26
-  stars: 12672
+  stars: 12678
   pushed_at: 2026-08-10
   archived: true
   license: MIT
@@ -220,8 +220,8 @@
   category: deep-research
   stage: [search, synthesize]
   added: 2026-07-26
-  stars: 9630
-  pushed_at: 2026-11-23
+  stars: 9697
+  pushed_at: 2026-11-30
   archived: false
   license: MIT
   language: Python
@@ -248,7 +248,7 @@
   category: deep-research
   stage: [search, synthesize, write]
   added: 2026-07-26
-  stars: 997
+  stars: 998
   pushed_at: 2026-01-12
   archived: false
   license: none
@@ -276,7 +276,7 @@
   category: deep-research
   stage: [write]
   added: 2026-07-26
-  stars: 540
+  stars: 548
   pushed_at: 2026-11-04
   archived: false
   license: MIT
@@ -309,7 +309,7 @@
   editor_pick: true
   why: "The most ambitious system in the catalogue and the best one to *read* if you want to see how far end-to-end automation currently goes."
   caveat: "Not a literature-review tool: it runs experiments and writes papers, at real API cost, under a bespoke non-standard licence. Output is workshop-grade. Treat as a research artefact, not infrastructure."
-  stars: 15034
+  stars: 15060
   pushed_at: 2025-12-19
   archived: false
   license: custom
@@ -323,7 +323,7 @@
   category: autonomous-science
   stage: [search, synthesize, write, review]
   added: 2026-07-26
-  stars: 7547
+  stars: 7572
   pushed_at: 2025-12-19
   archived: false
   license: custom
@@ -336,7 +336,7 @@
   category: autonomous-science
   stage: [search, synthesize, cite-check, write, review]
   added: 2026-07-26
-  stars: 14927
+  stars: 15016
   pushed_at: 2026-08-19
   archived: false
   license: MIT
@@ -350,7 +350,7 @@
   category: autonomous-science
   stage: [search, synthesize, write]
   added: 2026-07-26
-  stars: 5942
+  stars: 5957
   pushed_at: 2025-08-20
   archived: false
   license: MIT
@@ -364,7 +364,7 @@
   category: autonomous-science
   stage: [synthesize]
   added: 2026-07-26
-  stars: 643
+  stars: 644
   pushed_at: 2025-05-10
   archived: false
   license: Apache-2.0
@@ -378,7 +378,7 @@
   category: autonomous-science
   stage: [search, synthesize, write, review]
   added: 2026-07-26
-  stars: 322
+  stars: 323
   pushed_at: 2025-11-19
   archived: false
   license: MIT
@@ -392,7 +392,7 @@
   category: autonomous-science
   stage: [synthesize]
   added: 2026-07-26
-  stars: 292
+  stars: 293
   pushed_at: 2026-03-06
   archived: false
   license: MIT
@@ -411,8 +411,8 @@
   editor_pick: true
   why: "The highest-accuracy way to ask questions across your own PDFs and get answers that carry citations back to the source passage."
   caveat: "Needs an LLM key, and cost scales with corpus size. It answers questions over papers you already have — it will not find them or screen them for you."
-  stars: 9646
-  pushed_at: 2026-11-16
+  stars: 9716
+  pushed_at: 2026-11-30
   archived: false
   license: Apache-2.0
   language: Python
@@ -425,7 +425,7 @@
   category: paper-qa-rag
   stage: [search, read, synthesize]
   added: 2026-07-26
-  stars: 1793
+  stars: 1795
   pushed_at: 2026-07-14
   archived: false
   license: Apache-2.0
@@ -439,8 +439,8 @@
   category: paper-qa-rag
   stage: [read, synthesize, cite-check]
   added: 2026-07-26
-  stars: 525
-  pushed_at: 2026-10-31
+  stars: 527
+  pushed_at: 2026-11-28
   archived: false
   license: AGPL-3.0
   language: Python
@@ -458,8 +458,8 @@
   editor_pick: true
   why: "The only pick here with a measured claim: on a published review's own data it surfaced all 38 relevant papers after screening 5.5% of 4,544 records (see recipes/02). Academic provenance, runs fully offline, no key."
   caveat: "It ranks; you still decide. There is no automatic include/exclude, and no way to see your recall mid-review, so you need a stopping rule. Least-starred pick in the catalogue — popularity is not the signal here."
-  stars: 1077
-  pushed_at: 2026-11-16
+  stars: 1080
+  pushed_at: 2026-11-23
   archived: false
   license: Apache-2.0
   language: Python
@@ -472,7 +472,7 @@
   category: systematic-review
   stage: [screen]
   added: 2026-07-26
-  stars: 127
+  stars: 128
   pushed_at: 2026-11-17
   archived: false
   license: CC-BY-NC-ND-4.0
@@ -534,8 +534,8 @@
   editor_pick: true
   why: "The most complete bridge between a Zotero library and an AI client: semantic search, PDF full text and citation analysis over what you have already collected."
   caveat: "Useless unless you already keep your library in Zotero and use an MCP-capable client."
-  stars: 6036
-  pushed_at: 2026-11-19
+  stars: 6132
+  pushed_at: 2026-11-24
   archived: false
   license: MIT
   language: Python
@@ -551,7 +551,7 @@
   editor_pick: true
   why: "Search arXiv and pull papers into context as Markdown without leaving your assistant; ships a one-click `.mcpb` bundle."
   caveat: "arXiv-only. For biomedical work PubMed-MCP-Server or paper-search-mcp will cover far more of your field."
-  stars: 3297
+  stars: 3315
   pushed_at: 2026-11-14
   archived: false
   license: Apache-2.0
@@ -565,7 +565,7 @@
   category: mcp-servers
   stage: [search]
   added: 2026-07-26
-  stars: 3151
+  stars: 3229
   pushed_at: 2026-10-02
   archived: false
   license: MIT
@@ -593,7 +593,7 @@
   category: mcp-servers
   stage: [search]
   added: 2026-07-26
-  stars: 57
+  stars: 58
   pushed_at: 2025-08-11
   archived: false
   license: MIT
@@ -607,7 +607,7 @@
   category: mcp-servers
   stage: [search, cite-check]
   added: 2026-07-26
-  stars: 61
+  stars: 63
   pushed_at: 2026-11-12
   archived: false
   license: MIT
@@ -626,7 +626,7 @@
   editor_pick: true
   why: "Chat with your library inside Zotero itself, with no second application to run."
   caveat: "Interactive by design — it is a reading aid, not something you can put in a pipeline. AGPL-3.0, which matters if you plan to redistribute."
-  stars: 7541
+  stars: 7545
   pushed_at: 2026-11-17
   archived: false
   license: AGPL-3.0
@@ -640,8 +640,8 @@
   category: reference-management
   stage: [read, extract, synthesize]
   added: 2026-07-26
-  stars: 2714
-  pushed_at: 2026-11-23
+  stars: 2723
+  pushed_at: 2026-11-28
   archived: false
   license: AGPL-3.0
   language: JavaScript
@@ -687,8 +687,8 @@
   editor_pick: true
   why: "The most accurate PDF→Markdown converter for scientific documents: formulas, tables and 100+ languages, all local."
   caveat: "Heavy. If you want something lighter for straightforward papers, docling converted a 29-page paper in 78s on CPU (recipes/04) with tables intact; marker is faster still."
-  stars: 84197
-  pushed_at: 2026-11-22
+  stars: 84546
+  pushed_at: 2026-11-30
   archived: false
   license: Apache-2.0
   language: Python
@@ -701,8 +701,8 @@
   category: pdf-extraction
   stage: [extract]
   added: 2026-07-26
-  stars: 70916
-  pushed_at: 2026-11-23
+  stars: 71223
+  pushed_at: 2026-11-30
   archived: false
   license: MIT
   language: Python
@@ -715,8 +715,8 @@
   category: pdf-extraction
   stage: [extract]
   added: 2026-07-26
-  stars: 41029
-  pushed_at: 2026-11-20
+  stars: 41131
+  pushed_at: 2026-11-28
   archived: false
   license: Apache-2.0
   language: Python
@@ -729,8 +729,8 @@
   category: pdf-extraction
   stage: [read]
   added: 2026-07-26
-  stars: 38613
-  pushed_at: 2026-11-23
+  stars: 38792
+  pushed_at: 2026-11-30
   archived: false
   license: AGPL-3.0
   language: Python
@@ -743,8 +743,8 @@
   category: pdf-extraction
   stage: [extract]
   added: 2026-07-26
-  stars: 5241
-  pushed_at: 2026-11-23
+  stars: 5253
+  pushed_at: 2026-11-29
   archived: false
   license: Apache-2.0
   language: Java
@@ -757,7 +757,7 @@
   category: pdf-extraction
   stage: [extract]
   added: 2026-07-26
-  stars: 702
+  stars: 701
   pushed_at: 2025-12-07
   archived: false
   license: Apache-2.0
@@ -771,7 +771,7 @@
   category: pdf-extraction
   stage: [extract]
   added: 2026-07-26
-  stars: 457
+  stars: 458
   pushed_at: 2024-03-21
   archived: false
   license: MIT
@@ -787,7 +787,7 @@
   category: citation-graphs
   stage: [search]
   added: 2026-07-26
-  stars: 1887
+  stars: 1889
   pushed_at: 2026-03-24
   archived: false
   license: Unlicense
@@ -815,7 +815,7 @@
   category: citation-graphs
   stage: [search, cite-check]
   added: 2026-07-26
-  stars: 433
+  stars: 435
   pushed_at: 2026-10-05
   archived: false
   license: MIT
@@ -873,7 +873,7 @@
   category: writing-peer-review
   stage: [write, review]
   added: 2026-07-26
-  stars: 243
+  stars: 247
   pushed_at: 2026-05-11
   archived: false
   license: MIT
@@ -916,7 +916,7 @@
   category: writing-peer-review
   stage: [search, synthesize, cite-check, review]
   added: 2026-07-26
-  stars: 29
+  stars: 30
   pushed_at: 2026-03-25
   archived: false
   license: MIT
@@ -931,7 +931,7 @@
   repo: HKUST-KnowComp/Awesome-LLM-Scientific-Discovery
   category: awesome-lists
   added: 2026-07-26
-  stars: 445
+  stars: 447
   pushed_at: 2026-07-03
   archived: false
   license: MIT
@@ -944,8 +944,8 @@
   repo: handsome-rich/Awesome-Auto-Research-Tools
   category: awesome-lists
   added: 2026-07-26
-  stars: 1302
-  pushed_at: 2026-11-16
+  stars: 1315
+  pushed_at: 2026-11-23
   archived: false
   license: CC0-1.0
   language: Python
@@ -957,7 +957,7 @@
   repo: worldbench/awesome-ai-auto-research
   category: awesome-lists
   added: 2026-07-26
-  stars: 584
+  stars: 586
   pushed_at: 2026-11-20
   archived: false
   license: MIT
@@ -970,7 +970,7 @@
   repo: du-nlp-lab/LLM4SR
   category: awesome-lists
   added: 2026-07-26
-  stars: 134
+  stars: 135
   pushed_at: 2025-01-22
   archived: false
   license: MIT
@@ -983,7 +983,7 @@
   repo: 0x11c11e/awesome-ai-research-tools
   category: awesome-lists
   added: 2026-07-26
-  stars: 94
+  stars: 95
   pushed_at: 2026-11-12
   archived: false
   license: CC0-1.0
@@ -1001,7 +1001,7 @@
   archived: false
   license: CC-BY-4.0
   language: unknown
-  status: active
+  status: slowing
   desc_zh: "系统综述、荟萃分析与证据合成的开源工具"
   desc_en: "Open-source tools for systematic reviews, meta-analysis & evidence synthesis"
   desc_awesome: "Open-source tools for systematic reviews and meta-analysis."
