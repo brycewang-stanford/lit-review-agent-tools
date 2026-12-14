@@ -49,18 +49,18 @@ _Find candidate literature across databases._
 
 | Tool | Stars | Health | Licence | Also covers |
 |---|---|---|---|---|
-| [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | ~59.9k | 🟢 | CC-BY-NC-4.0 | Synthesize, Cite-check, Write, Review |
-| [STORM](https://github.com/stanford-oval/storm) | ~32.0k | 🔴 | MIT | Synthesize, Write |
-| [gpt-researcher](https://github.com/assafelovic/gpt-researcher) | ~31.1k | 🟢 | Apache-2.0 | Synthesize, Write |
-| [claude-skills](https://github.com/alirezarezvani/claude-skills) | ~31.0k | 🟢 | MIT | Synthesize, Write |
+| [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | ~60.8k | 🟢 | CC-BY-NC-4.0 | Synthesize, Cite-check, Write, Review |
+| [STORM](https://github.com/stanford-oval/storm) | ~32.1k | 🔴 | MIT | Synthesize, Write |
+| [claude-skills](https://github.com/alirezarezvani/claude-skills) | ~31.3k | 🟢 | MIT | Synthesize, Write |
+| [gpt-researcher](https://github.com/assafelovic/gpt-researcher) | ~31.2k | 🟢 | Apache-2.0 | Synthesize, Write |
 | [deep-research](https://github.com/dzhng/deep-research) | ~20.0k | 🟡 | MIT | Synthesize |
-| [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | ~15.6k | 🟢 | CC-BY-NC-4.0 | Synthesize, Cite-check, Write, Review |
-| [AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | ~15.1k | 🟡 | custom | Synthesize, Write, Review |
-| [AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | ~15.0k | 🟡 | MIT | Synthesize, Cite-check, Write, Review |
+| [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | ~15.8k | 🟢 | CC-BY-NC-4.0 | Synthesize, Cite-check, Write, Review |
+| [AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | ~15.1k | 🟢 | custom | Synthesize, Write, Review |
+| [AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | ~15.1k | 🟡 | MIT | Synthesize, Cite-check, Write, Review |
 | [open_deep_research](https://github.com/langchain-ai/open_deep_research) | ~12.7k | 🗄️ | MIT | Synthesize |
 | [local-deep-research](https://github.com/LearningCircuit/local-deep-research) | ~9.8k | 🟢 | MIT | Synthesize |
-| [AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | ~7.6k | 🟡 | custom | Synthesize, Write, Review |
-| [zotero-mcp](https://github.com/54yyyu/zotero-mcp) | ~6.3k | 🟢 | MIT | Read |
+| [AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | ~7.6k | 🟢 | custom | Synthesize, Write, Review |
+| [zotero-mcp](https://github.com/54yyyu/zotero-mcp) | ~6.4k | 🟢 | MIT | Read |
 | [open-deep-research](https://github.com/nickscamara/open-deep-research) | ~6.3k | 🔴 | Apache-2.0 | Synthesize |
 | [Agent-Laboratory](https://github.com/SamuelSchmidgall/AgentLaboratory) | ~6.0k | 🔴 | MIT | Synthesize, Write |
 | [arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) | ~3.3k | 🟢 | Apache-2.0 | Extract, Read |
@@ -71,11 +71,11 @@ _Find candidate literature across databases._
 | [qinyan-academic-skills](https://github.com/LeonChaoX/qinyan-academic-skills) | ~1.1k | 🟡 | MIT | Synthesize, Write |
 | [ScienceClaw](https://github.com/beita6969/ScienceClaw) | ~1.0k | 🟢 | MIT | Synthesize, Write |
 | [SurveyX](https://github.com/IAAR-Shanghai/SurveyX) | 999 | 🟡 | none | Synthesize, Write |
-| [agent-research-skills](https://github.com/lingzhi227/agent-research-skills) | 493 | 🟡 | none | Synthesize, Cite-check |
-| [semanticscholar](https://github.com/danielnsilva/semanticscholar) | 485 | 🟡 | MIT | Cite-check |
-| [ArxivDigest](https://github.com/AutoLLM/ArxivDigest) | 474 | 🔴 | MIT | — |
-| [pyalex](https://github.com/J535D165/pyalex) | 436 | 🟢 | MIT | Cite-check |
-| [medsci-skills](https://github.com/Aperivue/medsci-skills) | 419 | 🟢 | MIT | Cite-check, Write |
+| [agent-research-skills](https://github.com/lingzhi227/agent-research-skills) | 502 | 🟡 | none | Synthesize, Cite-check |
+| [semanticscholar](https://github.com/danielnsilva/semanticscholar) | 486 | 🟡 | MIT | Cite-check |
+| [ArxivDigest](https://github.com/AutoLLM/ArxivDigest) | 473 | 🔴 | MIT | — |
+| [pyalex](https://github.com/J535D165/pyalex) | 437 | 🟢 | MIT | Cite-check |
+| [medsci-skills](https://github.com/Aperivue/medsci-skills) | 427 | 🟢 | MIT | Cite-check, Write |
 | [Zochi](https://github.com/IntologyAI/Zochi) | 324 | 🔴 | MIT | Synthesize, Write, Review |
 | [AutoSurveyGPT](https://github.com/a554b554/AutoSurveyGPT) | 156 | 🔴 | MIT | Synthesize, Write |
 | [PubMed-MCP-Server](https://github.com/JackKuo666/PubMed-MCP-Server) | 132 | 🔴 | MIT | Read |
@@ -96,7 +96,7 @@ _Include/exclude at scale — the PRISMA bottleneck._
 |---|---|---|---|---|
 | [ASReview](https://github.com/asreview/asreview) | ~1.1k | 🟢 | Apache-2.0 | — |
 | [LatteReview](https://github.com/PouriaRouzrokh/LatteReview) | 128 | 🟢 | CC-BY-NC-ND-4.0 | — |
-| [prismAId](https://github.com/Open-and-Sustainable/prismAId) | 32 | 🟢 | AGPL-3.0 | Extract |
+| [prismAId](https://github.com/Open-and-Sustainable/prismAId) | 32 | 🟡 | AGPL-3.0 | Extract |
 | [prisma-review-tool](https://github.com/Black-Lights/prisma-review-tool) | niche | 🟢 | MIT | Search |
 
 ## Extract
@@ -107,16 +107,16 @@ _Turn PDFs into structured text or data._
 
 | Tool | Stars | Health | Licence | Also covers |
 |---|---|---|---|---|
-| [MinerU](https://github.com/opendatalab/MinerU) | ~84.8k | 🟢 | Apache-2.0 | — |
-| [docling](https://github.com/docling-project/docling) | ~71.6k | 🟢 | MIT | — |
-| [marker](https://github.com/datalab-to/marker) | ~41.2k | 🟢 | Apache-2.0 | — |
-| [paper-qa](https://github.com/Future-House/paper-qa) | ~9.7k | 🟢 | Apache-2.0 | Read, Synthesize, Cite-check |
+| [MinerU](https://github.com/opendatalab/MinerU) | ~85.2k | 🟢 | Apache-2.0 | — |
+| [docling](https://github.com/docling-project/docling) | ~72.0k | 🟢 | MIT | — |
+| [marker](https://github.com/datalab-to/marker) | ~41.3k | 🟢 | Apache-2.0 | — |
+| [paper-qa](https://github.com/Future-House/paper-qa) | ~9.8k | 🟢 | Apache-2.0 | Read, Synthesize, Cite-check |
 | [grobid](https://github.com/grobidOrg/grobid) | ~5.3k | 🟢 | Apache-2.0 | — |
 | [arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) | ~3.3k | 🟢 | Apache-2.0 | Search, Read |
 | [papersgpt-for-zotero](https://github.com/papersgpt/papersgpt-for-zotero) | ~2.7k | 🟢 | AGPL-3.0 | Read, Synthesize |
-| [paperetl](https://github.com/neuml/paperetl) | 701 | 🟡 | Apache-2.0 | — |
+| [paperetl](https://github.com/neuml/paperetl) | 700 | 🔴 | Apache-2.0 | — |
 | [scipdf_parser](https://github.com/titipata/scipdf_parser) | 458 | 🔴 | MIT | — |
-| [prismAId](https://github.com/Open-and-Sustainable/prismAId) | 32 | 🟢 | AGPL-3.0 | Screen |
+| [prismAId](https://github.com/Open-and-Sustainable/prismAId) | 32 | 🟡 | AGPL-3.0 | Screen |
 
 ## Read
 
@@ -124,16 +124,16 @@ _Read, annotate, and interrogate individual papers._
 
 | Tool | Stars | Health | Licence | Also covers |
 |---|---|---|---|---|
-| [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | ~38.9k | 🟢 | AGPL-3.0 | — |
-| [paper-qa](https://github.com/Future-House/paper-qa) | ~9.7k | 🟢 | Apache-2.0 | Extract, Synthesize, Cite-check |
+| [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | ~39.0k | 🟢 | AGPL-3.0 | — |
+| [paper-qa](https://github.com/Future-House/paper-qa) | ~9.8k | 🟢 | Apache-2.0 | Extract, Synthesize, Cite-check |
 | [zotero-gpt](https://github.com/MuiseDestiny/zotero-gpt) | ~7.6k | 🟢 | AGPL-3.0 | Synthesize |
-| [zotero-mcp](https://github.com/54yyyu/zotero-mcp) | ~6.3k | 🟢 | MIT | Search |
+| [zotero-mcp](https://github.com/54yyyu/zotero-mcp) | ~6.4k | 🟢 | MIT | Search |
 | [arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) | ~3.3k | 🟢 | Apache-2.0 | Search, Extract |
 | [papersgpt-for-zotero](https://github.com/papersgpt/papersgpt-for-zotero) | ~2.7k | 🟢 | AGPL-3.0 | Extract, Synthesize |
 | [paperai](https://github.com/neuml/paperai) | ~1.8k | 🟡 | Apache-2.0 | Search, Synthesize |
 | [ai-research-assistant](https://github.com/lifan0127/ai-research-assistant) | ~1.7k | 🔴 | AGPL-3.0 | Synthesize |
 | [dr-claw](https://github.com/OpenLAIR/dr-claw) | ~1.2k | 🟢 | custom | Search, Synthesize, Write |
-| [openpaper](https://github.com/khoj-ai/openpaper) | 529 | 🟢 | AGPL-3.0 | Synthesize, Cite-check |
+| [openpaper](https://github.com/khoj-ai/openpaper) | 533 | 🟢 | AGPL-3.0 | Synthesize, Cite-check |
 | [PubMed-MCP-Server](https://github.com/JackKuo666/PubMed-MCP-Server) | 132 | 🔴 | MIT | Search |
 | [paper-note-filler](https://github.com/chauff/paper-note-filler) | 48 | 🔴 | none | — |
 
@@ -143,18 +143,18 @@ _Combine findings across papers into themes._
 
 | Tool | Stars | Health | Licence | Also covers |
 |---|---|---|---|---|
-| [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | ~59.9k | 🟢 | CC-BY-NC-4.0 | Search, Cite-check, Write, Review |
-| [STORM](https://github.com/stanford-oval/storm) | ~32.0k | 🔴 | MIT | Search, Write |
-| [gpt-researcher](https://github.com/assafelovic/gpt-researcher) | ~31.1k | 🟢 | Apache-2.0 | Search, Write |
-| [claude-skills](https://github.com/alirezarezvani/claude-skills) | ~31.0k | 🟢 | MIT | Search, Write |
+| [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | ~60.8k | 🟢 | CC-BY-NC-4.0 | Search, Cite-check, Write, Review |
+| [STORM](https://github.com/stanford-oval/storm) | ~32.1k | 🔴 | MIT | Search, Write |
+| [claude-skills](https://github.com/alirezarezvani/claude-skills) | ~31.3k | 🟢 | MIT | Search, Write |
+| [gpt-researcher](https://github.com/assafelovic/gpt-researcher) | ~31.2k | 🟢 | Apache-2.0 | Search, Write |
 | [deep-research](https://github.com/dzhng/deep-research) | ~20.0k | 🟡 | MIT | Search |
-| [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | ~15.6k | 🟢 | CC-BY-NC-4.0 | Search, Cite-check, Write, Review |
-| [AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | ~15.1k | 🟡 | custom | Search, Write, Review |
-| [AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | ~15.0k | 🟡 | MIT | Search, Cite-check, Write, Review |
+| [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | ~15.8k | 🟢 | CC-BY-NC-4.0 | Search, Cite-check, Write, Review |
+| [AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | ~15.1k | 🟢 | custom | Search, Write, Review |
+| [AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | ~15.1k | 🟡 | MIT | Search, Cite-check, Write, Review |
 | [open_deep_research](https://github.com/langchain-ai/open_deep_research) | ~12.7k | 🗄️ | MIT | Search |
 | [local-deep-research](https://github.com/LearningCircuit/local-deep-research) | ~9.8k | 🟢 | MIT | Search |
-| [paper-qa](https://github.com/Future-House/paper-qa) | ~9.7k | 🟢 | Apache-2.0 | Extract, Read, Cite-check |
-| [AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | ~7.6k | 🟡 | custom | Search, Write, Review |
+| [paper-qa](https://github.com/Future-House/paper-qa) | ~9.8k | 🟢 | Apache-2.0 | Extract, Read, Cite-check |
+| [AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | ~7.6k | 🟢 | custom | Search, Write, Review |
 | [zotero-gpt](https://github.com/MuiseDestiny/zotero-gpt) | ~7.6k | 🟢 | AGPL-3.0 | Read |
 | [open-deep-research](https://github.com/nickscamara/open-deep-research) | ~6.3k | 🔴 | Apache-2.0 | Search |
 | [Agent-Laboratory](https://github.com/SamuelSchmidgall/AgentLaboratory) | ~6.0k | 🔴 | MIT | Search, Write |
@@ -165,9 +165,9 @@ _Combine findings across papers into themes._
 | [qinyan-academic-skills](https://github.com/LeonChaoX/qinyan-academic-skills) | ~1.1k | 🟡 | MIT | Search, Write |
 | [ScienceClaw](https://github.com/beita6969/ScienceClaw) | ~1.0k | 🟢 | MIT | Search, Write |
 | [SurveyX](https://github.com/IAAR-Shanghai/SurveyX) | 999 | 🟡 | none | Search, Write |
-| [SciAgentsDiscovery](https://github.com/lamm-mit/SciAgentsDiscovery) | 647 | 🔴 | Apache-2.0 | — |
-| [openpaper](https://github.com/khoj-ai/openpaper) | 529 | 🟢 | AGPL-3.0 | Read, Cite-check |
-| [agent-research-skills](https://github.com/lingzhi227/agent-research-skills) | 493 | 🟡 | none | Search, Cite-check |
+| [SciAgentsDiscovery](https://github.com/lamm-mit/SciAgentsDiscovery) | 648 | 🔴 | Apache-2.0 | — |
+| [openpaper](https://github.com/khoj-ai/openpaper) | 533 | 🟢 | AGPL-3.0 | Read, Cite-check |
+| [agent-research-skills](https://github.com/lingzhi227/agent-research-skills) | 502 | 🟡 | none | Search, Cite-check |
 | [Zochi](https://github.com/IntologyAI/Zochi) | 324 | 🔴 | MIT | Search, Write, Review |
 | [DeepInnovator](https://github.com/HKUDS/DeepInnovator) | 294 | 🟡 | MIT | — |
 | [AutoSurveyGPT](https://github.com/a554b554/AutoSurveyGPT) | 156 | 🔴 | MIT | Search, Write |
@@ -182,15 +182,15 @@ _Verify citations and claims against the sources._
 
 | Tool | Stars | Health | Licence | Also covers |
 |---|---|---|---|---|
-| [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | ~59.9k | 🟢 | CC-BY-NC-4.0 | Search, Synthesize, Write, Review |
-| [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | ~15.6k | 🟢 | CC-BY-NC-4.0 | Search, Synthesize, Write, Review |
-| [AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | ~15.0k | 🟡 | MIT | Search, Synthesize, Write, Review |
-| [paper-qa](https://github.com/Future-House/paper-qa) | ~9.7k | 🟢 | Apache-2.0 | Extract, Read, Synthesize |
-| [openpaper](https://github.com/khoj-ai/openpaper) | 529 | 🟢 | AGPL-3.0 | Read, Synthesize |
-| [agent-research-skills](https://github.com/lingzhi227/agent-research-skills) | 493 | 🟡 | none | Search, Synthesize |
-| [semanticscholar](https://github.com/danielnsilva/semanticscholar) | 485 | 🟡 | MIT | Search |
-| [pyalex](https://github.com/J535D165/pyalex) | 436 | 🟢 | MIT | Search |
-| [medsci-skills](https://github.com/Aperivue/medsci-skills) | 419 | 🟢 | MIT | Search, Write |
+| [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | ~60.8k | 🟢 | CC-BY-NC-4.0 | Search, Synthesize, Write, Review |
+| [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | ~15.8k | 🟢 | CC-BY-NC-4.0 | Search, Synthesize, Write, Review |
+| [AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | ~15.1k | 🟡 | MIT | Search, Synthesize, Write, Review |
+| [paper-qa](https://github.com/Future-House/paper-qa) | ~9.8k | 🟢 | Apache-2.0 | Extract, Read, Synthesize |
+| [openpaper](https://github.com/khoj-ai/openpaper) | 533 | 🟢 | AGPL-3.0 | Read, Synthesize |
+| [agent-research-skills](https://github.com/lingzhi227/agent-research-skills) | 502 | 🟡 | none | Search, Synthesize |
+| [semanticscholar](https://github.com/danielnsilva/semanticscholar) | 486 | 🟡 | MIT | Search |
+| [pyalex](https://github.com/J535D165/pyalex) | 437 | 🟢 | MIT | Search |
+| [medsci-skills](https://github.com/Aperivue/medsci-skills) | 427 | 🟢 | MIT | Search, Write |
 | [openalex-research-mcp](https://github.com/oksure/openalex-research-mcp) | 64 | 🟢 | MIT | Search |
 | [academic-research-plugin](https://github.com/JeanDiable/academic-research-plugin) | 31 | 🟡 | MIT | Search, Synthesize, Review |
 
@@ -200,26 +200,26 @@ _Draft the prose._
 
 | Tool | Stars | Health | Licence | Also covers |
 |---|---|---|---|---|
-| [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | ~59.9k | 🟢 | CC-BY-NC-4.0 | Search, Synthesize, Cite-check, Review |
-| [STORM](https://github.com/stanford-oval/storm) | ~32.0k | 🔴 | MIT | Search, Synthesize |
-| [gpt-researcher](https://github.com/assafelovic/gpt-researcher) | ~31.1k | 🟢 | Apache-2.0 | Search, Synthesize |
-| [claude-skills](https://github.com/alirezarezvani/claude-skills) | ~31.0k | 🟢 | MIT | Search, Synthesize |
-| [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | ~15.6k | 🟢 | CC-BY-NC-4.0 | Search, Synthesize, Cite-check, Review |
-| [AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | ~15.1k | 🟡 | custom | Search, Synthesize, Review |
-| [AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | ~15.0k | 🟡 | MIT | Search, Synthesize, Cite-check, Review |
-| [Research-Paper-Writing-Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills) | ~8.9k | 🟡 | MIT | — |
-| [AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | ~7.6k | 🟡 | custom | Search, Synthesize, Review |
+| [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | ~60.8k | 🟢 | CC-BY-NC-4.0 | Search, Synthesize, Cite-check, Review |
+| [STORM](https://github.com/stanford-oval/storm) | ~32.1k | 🔴 | MIT | Search, Synthesize |
+| [claude-skills](https://github.com/alirezarezvani/claude-skills) | ~31.3k | 🟢 | MIT | Search, Synthesize |
+| [gpt-researcher](https://github.com/assafelovic/gpt-researcher) | ~31.2k | 🟢 | Apache-2.0 | Search, Synthesize |
+| [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | ~15.8k | 🟢 | CC-BY-NC-4.0 | Search, Synthesize, Cite-check, Review |
+| [AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | ~15.1k | 🟢 | custom | Search, Synthesize, Review |
+| [AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | ~15.1k | 🟡 | MIT | Search, Synthesize, Cite-check, Review |
+| [Research-Paper-Writing-Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills) | ~9.0k | 🟡 | MIT | — |
+| [AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | ~7.6k | 🟢 | custom | Search, Synthesize, Review |
 | [Agent-Laboratory](https://github.com/SamuelSchmidgall/AgentLaboratory) | ~6.0k | 🔴 | MIT | Search, Synthesize |
 | [academic-paper-skills](https://github.com/lishix520/academic-paper-skills) | ~1.5k | 🟡 | MIT | — |
 | [dr-claw](https://github.com/OpenLAIR/dr-claw) | ~1.2k | 🟢 | custom | Search, Read, Synthesize |
 | [qinyan-academic-skills](https://github.com/LeonChaoX/qinyan-academic-skills) | ~1.1k | 🟡 | MIT | Search, Synthesize |
 | [ScienceClaw](https://github.com/beita6969/ScienceClaw) | ~1.0k | 🟢 | MIT | Search, Synthesize |
 | [SurveyX](https://github.com/IAAR-Shanghai/SurveyX) | 999 | 🟡 | none | Search, Synthesize |
-| [opendraft](https://github.com/federicodeponte/opendraft) | 554 | 🟢 | MIT | — |
-| [medsci-skills](https://github.com/Aperivue/medsci-skills) | 419 | 🟢 | MIT | Search, Cite-check |
+| [opendraft](https://github.com/federicodeponte/opendraft) | 564 | 🟢 | MIT | — |
+| [medsci-skills](https://github.com/Aperivue/medsci-skills) | 427 | 🟢 | MIT | Search, Cite-check |
 | [Zochi](https://github.com/IntologyAI/Zochi) | 324 | 🔴 | MIT | Search, Synthesize, Review |
 | [lmms-lab-writer](https://github.com/EvolvingLMMs-Lab/lmms-lab-writer) | 287 | 🟡 | MIT | — |
-| [academic-writing-agents](https://github.com/andrehuang/academic-writing-agents) | 255 | 🟡 | MIT | Review |
+| [academic-writing-agents](https://github.com/andrehuang/academic-writing-agents) | 260 | 🟡 | MIT | Review |
 | [AutoSurveyGPT](https://github.com/a554b554/AutoSurveyGPT) | 156 | 🔴 | MIT | Search, Synthesize |
 | [LitLLM](https://github.com/LitLLM/LitLLM) | 54 | 🟡 | Apache-2.0 | Search, Synthesize |
 
@@ -229,13 +229,13 @@ _Critique a draft before a human reviewer does._
 
 | Tool | Stars | Health | Licence | Also covers |
 |---|---|---|---|---|
-| [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | ~59.9k | 🟢 | CC-BY-NC-4.0 | Search, Synthesize, Cite-check, Write |
-| [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | ~15.6k | 🟢 | CC-BY-NC-4.0 | Search, Synthesize, Cite-check, Write |
-| [AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | ~15.1k | 🟡 | custom | Search, Synthesize, Write |
-| [AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | ~15.0k | 🟡 | MIT | Search, Synthesize, Cite-check, Write |
-| [AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | ~7.6k | 🟡 | custom | Search, Synthesize, Write |
+| [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | ~60.8k | 🟢 | CC-BY-NC-4.0 | Search, Synthesize, Cite-check, Write |
+| [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | ~15.8k | 🟢 | CC-BY-NC-4.0 | Search, Synthesize, Cite-check, Write |
+| [AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | ~15.1k | 🟢 | custom | Search, Synthesize, Write |
+| [AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | ~15.1k | 🟡 | MIT | Search, Synthesize, Cite-check, Write |
+| [AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | ~7.6k | 🟢 | custom | Search, Synthesize, Write |
 | [Zochi](https://github.com/IntologyAI/Zochi) | 324 | 🔴 | MIT | Search, Synthesize, Write |
-| [academic-writing-agents](https://github.com/andrehuang/academic-writing-agents) | 255 | 🟡 | MIT | Write |
+| [academic-writing-agents](https://github.com/andrehuang/academic-writing-agents) | 260 | 🟡 | MIT | Write |
 | [ai-peer-review](https://github.com/poldrack/ai-peer-review) | 160 | 🟡 | MIT | — |
 | [academic-research-plugin](https://github.com/JeanDiable/academic-research-plugin) | 31 | 🟡 | MIT | Search, Synthesize, Cite-check |
 | [open_reviewer](https://github.com/maxidl/openreviewer) | 19 | 🔴 | none | — |
