@@ -19,8 +19,8 @@
 - [marker](https://github.com/datalab-to/marker) — Fast conversion of PDFs and documents to clean Markdown and JSON. `pdf-extraction`
 - [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) — Layout-preserving scientific-PDF translation that keeps formulas and figures intact. `pdf-extraction`
 - [STORM](https://github.com/stanford-oval/storm) — Retrieval-grounded system that writes cited, encyclopedia-style long articles from a topic. `deep-research`
-- [gpt-researcher](https://github.com/assafelovic/gpt-researcher) — Autonomous agent that runs deep research on any topic and outputs a cited report. `deep-research`
 - [claude-skills](https://github.com/alirezarezvani/claude-skills) — Large skill collection including a literature-review, grants, and deep-research stack. `all-in-one`
+- [gpt-researcher](https://github.com/assafelovic/gpt-researcher) — Autonomous agent that runs deep research on any topic and outputs a cited report. `deep-research`
 - [deep-research](https://github.com/dzhng/deep-research) — Minimal iterative deep-research agent that is small and easy to hack on. `deep-research`
 - [academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) — Codex-native sibling with a human-in-the-loop research flow. `all-in-one`
 - [AI-Scientist](https://github.com/SakanaAI/AI-Scientist) — End-to-end automated discovery covering literature review, experiments, writing, and review. `autonomous-science`
@@ -83,7 +83,7 @@
 
 ## Watch list
 
-16 entries have not been pushed to in over a year, or are archived. They stay listed while still useful; see [HEALTH.md](HEALTH.md) for the full picture.
+17 entries have not been pushed to in over a year, or are archived. They stay listed while still useful; see [HEALTH.md](HEALTH.md) for the full picture.
 
 - [AutoSurveyGPT](https://github.com/a554b554/AutoSurveyGPT) — last push 2023-05-23 (stale)
 - [scipdf_parser](https://github.com/titipata/scipdf_parser) — last push 2024-03-21 (stale)
@@ -100,4 +100,5 @@
 - [STORM](https://github.com/stanford-oval/storm) — last push 2025-09-30 (stale)
 - [Zochi](https://github.com/IntologyAI/Zochi) — last push 2025-11-19 (stale)
 - [paper-note-filler](https://github.com/chauff/paper-note-filler) — last push 2025-11-20 (stale)
+- [paperetl](https://github.com/neuml/paperetl) — last push 2025-12-07 (stale)
 - [open_deep_research](https://github.com/langchain-ai/open_deep_research) — last push 2026-08-10 (archived)
