@@ -11,16 +11,16 @@ Four of these stages have a workflow in [recipes/](recipes/) that was actually r
 
 | Stage | What it means | Tools |
 |---|---|---|
-| **Search** | Find candidate literature across databases. | 36 |
+| **Search** | Find candidate literature across databases. | 37 |
 | **Screen** | Include/exclude at scale — the PRISMA bottleneck. | 4 |
 | **Extract** | Turn PDFs into structured text or data. | 10 |
-| **Read** | Read, annotate, and interrogate individual papers. | 12 |
-| **Synthesize** | Combine findings across papers into themes. | 30 |
-| **Cite-check** | Verify citations and claims against the sources. | 11 |
+| **Read** | Read, annotate, and interrogate individual papers. | 13 |
+| **Synthesize** | Combine findings across papers into themes. | 31 |
+| **Cite-check** | Verify citations and claims against the sources. | 12 |
 | **Write** | Draft the prose. | 22 |
 | **Review** | Critique a draft before a human reviewer does. | 10 |
 
-The distribution is lopsided: **36 tools help you search**, but only **4 help you screen** and **10 help you extract**. The ecosystem is thickest where the work is easiest to automate and thinnest in the middle of a real review — which is worth knowing before you assume a tool exists for your bottleneck.
+The distribution is lopsided: **37 tools help you search**, but only **4 help you screen** and **10 help you extract**. The ecosystem is thickest where the work is easiest to automate and thinnest in the middle of a real review — which is worth knowing before you assume a tool exists for your bottleneck.
 
 ## Editor's picks by stage
 
@@ -79,6 +79,7 @@ _Find candidate literature across databases._
 | [Zochi](https://github.com/IntologyAI/Zochi) | 324 | 🔴 | MIT | Synthesize, Write, Review |
 | [AutoSurveyGPT](https://github.com/a554b554/AutoSurveyGPT) | 156 | 🔴 | MIT | Synthesize, Write |
 | [PubMed-MCP-Server](https://github.com/JackKuo666/PubMed-MCP-Server) | 132 | 🔴 | MIT | Read |
+| [Agent for Research](https://github.com/ZakeryZhu/Agent-for-Research) | 93 | 🟢 | MIT | Read, Synthesize, Cite-check |
 | [openalex-research-mcp](https://github.com/oksure/openalex-research-mcp) | 64 | 🟢 | MIT | Cite-check |
 | [alex-mcp](https://github.com/drAbreu/alex-mcp) | 59 | 🔴 | MIT | — |
 | [LitLLM](https://github.com/LitLLM/LitLLM) | 54 | 🟡 | Apache-2.0 | Synthesize, Write |
@@ -135,6 +136,7 @@ _Read, annotate, and interrogate individual papers._
 | [dr-claw](https://github.com/OpenLAIR/dr-claw) | ~1.2k | 🟢 | custom | Search, Synthesize, Write |
 | [openpaper](https://github.com/khoj-ai/openpaper) | 539 | 🟢 | AGPL-3.0 | Synthesize, Cite-check |
 | [PubMed-MCP-Server](https://github.com/JackKuo666/PubMed-MCP-Server) | 132 | 🔴 | MIT | Search |
+| [Agent for Research](https://github.com/ZakeryZhu/Agent-for-Research) | 93 | 🟢 | MIT | Search, Synthesize, Cite-check |
 | [paper-note-filler](https://github.com/chauff/paper-note-filler) | 48 | 🔴 | none | — |
 
 ## Synthesize
@@ -171,6 +173,7 @@ _Combine findings across papers into themes._
 | [Zochi](https://github.com/IntologyAI/Zochi) | 324 | 🔴 | MIT | Search, Write, Review |
 | [DeepInnovator](https://github.com/HKUDS/DeepInnovator) | 294 | 🟡 | MIT | — |
 | [AutoSurveyGPT](https://github.com/a554b554/AutoSurveyGPT) | 156 | 🔴 | MIT | Search, Write |
+| [Agent for Research](https://github.com/ZakeryZhu/Agent-for-Research) | 93 | 🟢 | MIT | Search, Read, Cite-check |
 | [LitLLM](https://github.com/LitLLM/LitLLM) | 54 | 🟡 | Apache-2.0 | Search, Write |
 | [academic-research-plugin](https://github.com/JeanDiable/academic-research-plugin) | 31 | 🟡 | MIT | Search, Cite-check, Review |
 
@@ -191,6 +194,7 @@ _Verify citations and claims against the sources._
 | [semanticscholar](https://github.com/danielnsilva/semanticscholar) | 487 | 🟡 | MIT | Search |
 | [pyalex](https://github.com/J535D165/pyalex) | 440 | 🟢 | MIT | Search |
 | [medsci-skills](https://github.com/Aperivue/medsci-skills) | 437 | 🟢 | MIT | Search, Write |
+| [Agent for Research](https://github.com/ZakeryZhu/Agent-for-Research) | 93 | 🟢 | MIT | Search, Read, Synthesize |
 | [openalex-research-mcp](https://github.com/oksure/openalex-research-mcp) | 64 | 🟢 | MIT | Search |
 | [academic-research-plugin](https://github.com/JeanDiable/academic-research-plugin) | 31 | 🟡 | MIT | Search, Synthesize, Review |
 

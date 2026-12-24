@@ -988,6 +988,29 @@
       "description_zh": "Zotero 内的「Aria」LLM 研究助手"
     },
     {
+      "name": "Agent for Research",
+      "repo": "ZakeryZhu/Agent-for-Research",
+      "url": "https://github.com/ZakeryZhu/Agent-for-Research",
+      "category": "reference-management",
+      "stage": [
+        "search",
+        "read",
+        "synthesize",
+        "cite-check"
+      ],
+      "editor_pick": false,
+      "why": null,
+      "caveat": null,
+      "stars": 93,
+      "pushed_at": "2026-12-23",
+      "status": "active",
+      "archived": false,
+      "license": "MIT",
+      "language": "Python",
+      "description_en": "Open-source AI research assistant in Zotero for library and online search, PDF reading, literature synthesis and citation checks.",
+      "description_zh": "集成在 Zotero 中的开源 AI 科研助手，支持库内和联网检索、PDF 精读、研究主题梳理与引文核查。"
+    },
+    {
       "name": "paper-note-filler",
       "repo": "chauff/paper-note-filler",
       "url": "https://github.com/chauff/paper-note-filler",

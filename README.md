@@ -94,6 +94,7 @@ Every entry carries a maintenance status and a licence, refreshed weekly from th
 - [zotero-gpt](https://github.com/MuiseDestiny/zotero-gpt) - Integrates a chat assistant into Zotero to talk with your library.
 - [papersgpt-for-zotero](https://github.com/papersgpt/papersgpt-for-zotero) - Zotero plugin to chat with and batch-process PDFs across many models.
 - [ai-research-assistant](https://github.com/lifan0127/ai-research-assistant) - Assistant that lives inside Zotero for research tasks.
+- [Agent for Research](https://github.com/ZakeryZhu/Agent-for-Research) - AI research assistant for Zotero that searches papers, summarizes findings and links answers to source passages.
 - [paper-note-filler](https://github.com/chauff/paper-note-filler) - Obsidian plugin that auto-creates notes from scholarly sources.
 
 ## PDF to Structured Data

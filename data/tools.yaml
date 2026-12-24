@@ -649,6 +649,21 @@
   desc_zh: "Zotero 内的「Aria」LLM 研究助手"
   desc_en: "\"Aria\" — LLM-powered research assistant inside Zotero"
   desc_awesome: "Assistant that lives inside Zotero for research tasks."
+- name: "Agent for Research"
+  repo: ZakeryZhu/Agent-for-Research
+  category: reference-management
+  stage: [search, read, synthesize, cite-check]
+  added: 2026-12-24
+  stars: 93
+  pushed_at: 2026-12-23
+  archived: false
+  license: MIT
+  language: Python
+  status: active
+  desc_zh: "集成在 Zotero 中的开源 AI 科研助手，支持库内和联网检索、PDF 精读、研究主题梳理与引文核查。"
+  desc_en: "Open-source AI research assistant in Zotero for library and online search, PDF reading, literature synthesis and citation checks."
+  desc_awesome: "AI research assistant for Zotero that searches papers, summarizes findings and links answers to source passages."
+
 - name: "paper-note-filler"
   repo: chauff/paper-note-filler
   category: reference-management
