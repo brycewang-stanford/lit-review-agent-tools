@@ -121,6 +121,7 @@ Every entry carries a maintenance status and a licence, refreshed weekly from th
 - [ai-peer-review](https://github.com/poldrack/ai-peer-review) - Multi-model meta-review that synthesizes independent reviews of a paper.
 - [openreviewer](https://github.com/maxidl/openreviewer) - Generates peer reviews of conference papers for pre-submission feedback.
 - [academic-research-plugin](https://github.com/JeanDiable/academic-research-plugin) - Claude Code plugin for surveys, paper reviews, and finding research gaps.
+- [martllm-mcp](https://github.com/AL-Global-Org/martllm-mcp-local) - Makes figures, slide images and narration audio, quoting a price ceiling before each generation.
 
 ## Awesome Lists
 

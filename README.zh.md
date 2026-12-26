@@ -14,13 +14,13 @@ _让 AI 智能体帮你完成 检索 → 阅读 → 抽取 → 综述 → 引用
 [![Stars](https://img.shields.io/github/stars/brycewang-stanford/lit-review-agent-tools?style=social)](https://github.com/brycewang-stanford/lit-review-agent-tools/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/brycewang-stanford/lit-review-agent-tools)](https://github.com/brycewang-stanford/lit-review-agent-tools/commits)
 <!-- BEGIN GENERATED:badge -->
-![Tools](https://img.shields.io/badge/tools-66-blue)
+![Tools](https://img.shields.io/badge/tools-67-blue)
 <!-- END GENERATED:badge -->
 
 **简体中文** · [English](README.en.md) · [Awesome list](README.md) · **[🔍 可搜索站点](https://brycewang-stanford.github.io/lit-review-agent-tools/)**
 
 <!-- BEGIN GENERATED:tagline -->
-<em>收录 <b>66</b> 个用于文献综述的开源项目，按使用场景分类 · 每季度更新 · 欢迎 PR</em>
+<em>收录 <b>67</b> 个用于文献综述的开源项目，按使用场景分类 · 每季度更新 · 欢迎 PR</em>
 <!-- END GENERATED:tagline -->
 
 </div>
@@ -252,6 +252,7 @@ _让 AI 智能体帮你完成 检索 → 阅读 → 抽取 → 综述 → 引用
 | [ai-peer-review](https://github.com/poldrack/ai-peer-review) | 159 | 🟡 | MIT | 多 LLM 元评审：独立评审 + 综合成 meta-review |
 | [open_reviewer](https://github.com/maxidl/openreviewer) | 19 | 🔴 | none | 为 ML/AI 会议论文生成高质量同行评审，用于投稿前反馈 |
 | [academic-research-plugin](https://github.com/JeanDiable/academic-research-plugin) | 31 | 🟡 | MIT | Claude Code 插件：文献综述、论文评审、引用管理，检索 arXiv/S2/DBLP 并识别研究空白 |
+| [martllm-mcp](https://github.com/AL-Global-Org/martllm-mcp-local) | 小众 | ❔ | — | 用报价上限制作论文插图、幻灯片配图和讲解音频：先报价，再在不超过上限的前提下生成 |
 
 ---
 

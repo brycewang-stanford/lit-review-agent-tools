@@ -14,13 +14,13 @@ _Let AI agents handle the whole loop: search → read → extract → synthesize
 [![Stars](https://img.shields.io/github/stars/brycewang-stanford/lit-review-agent-tools?style=social)](https://github.com/brycewang-stanford/lit-review-agent-tools/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/brycewang-stanford/lit-review-agent-tools)](https://github.com/brycewang-stanford/lit-review-agent-tools/commits)
 <!-- BEGIN GENERATED:badge -->
-![Tools](https://img.shields.io/badge/tools-66-blue)
+![Tools](https://img.shields.io/badge/tools-67-blue)
 <!-- END GENERATED:badge -->
 
 [简体中文](README.zh.md) · **English** · **[🔍 Searchable site](https://brycewang-stanford.github.io/lit-review-agent-tools/)**
 
 <!-- BEGIN GENERATED:tagline -->
-<em><b>66</b> open-source projects for literature review, organized by use case · updated quarterly · PRs welcome</em>
+<em><b>67</b> open-source projects for literature review, organized by use case · updated quarterly · PRs welcome</em>
 <!-- END GENERATED:tagline -->
 
 </div>
@@ -256,6 +256,7 @@ I want to chat with my library inside Zotero ───────────�
 | [ai-peer-review](https://github.com/poldrack/ai-peer-review) | 159 | 🟡 | MIT | Multi-LLM meta-review: independent reviews synthesized into a meta-review |
 | [open_reviewer](https://github.com/maxidl/openreviewer) | 19 | 🔴 | none | Generates high-quality peer reviews of ML/AI conference papers for pre-submission feedback |
 | [academic-research-plugin](https://github.com/JeanDiable/academic-research-plugin) | 31 | 🟡 | MIT | Claude Code plugin: lit surveys, paper reviews, citation management; searches arXiv/S2/DBLP and finds research gaps |
+| [martllm-mcp](https://github.com/AL-Global-Org/martllm-mcp-local) | niche | ❔ | — | Figures, slide images and narration audio from a price ceiling: quote first, then generate without exceeding it |
 
 ---
 
