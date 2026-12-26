@@ -912,6 +912,17 @@
   desc_en: "Claude Code plugin: lit surveys, paper reviews, citation management; searches arXiv/S2/DBLP and finds research gaps"
   desc_awesome: "Claude Code plugin for surveys, paper reviews, and finding research gaps."
 
+- name: "martllm-mcp"
+  repo: AL-Global-Org/martllm-mcp-local
+  category: writing-peer-review
+  stage: [write]
+  added: 2026-12-26
+  stars: null
+  stars_label: {zh: "小众", en: "niche"}
+  desc_zh: "用报价上限制作论文插图、幻灯片配图和讲解音频：先报价，再在不超过上限的前提下生成"
+  desc_en: "Figures, slide images and narration audio from a price ceiling: quote first, then generate without exceeding it"
+  desc_awesome: "Makes figures, slide images and narration audio, quoting a price ceiling before each generation."
+
 # ── awesome-lists ───────────────────────────────────────────────
 - name: "Awesome-LLM-Scientific-Discovery"
   repo: HKUST-KnowComp/Awesome-LLM-Scientific-Discovery

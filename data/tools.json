@@ -1354,6 +1354,26 @@
       "description_zh": "Claude Code 插件：文献综述、论文评审、引用管理，检索 arXiv/S2/DBLP 并识别研究空白"
     },
     {
+      "name": "martllm-mcp",
+      "repo": "AL-Global-Org/martllm-mcp-local",
+      "url": "https://github.com/AL-Global-Org/martllm-mcp-local",
+      "category": "writing-peer-review",
+      "stage": [
+        "write"
+      ],
+      "editor_pick": false,
+      "why": null,
+      "caveat": null,
+      "stars": null,
+      "pushed_at": null,
+      "status": null,
+      "archived": null,
+      "license": null,
+      "language": null,
+      "description_en": "Figures, slide images and narration audio from a price ceiling: quote first, then generate without exceeding it",
+      "description_zh": "用报价上限制作论文插图、幻灯片配图和讲解音频：先报价，再在不超过上限的前提下生成"
+    },
+    {
       "name": "Awesome-LLM-Scientific-Discovery",
       "repo": "HKUST-KnowComp/Awesome-LLM-Scientific-Discovery",
       "url": "https://github.com/HKUST-KnowComp/Awesome-LLM-Scientific-Discovery",

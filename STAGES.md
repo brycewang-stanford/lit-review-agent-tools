@@ -17,7 +17,7 @@ Four of these stages have a workflow in [recipes/](recipes/) that was actually r
 | **Read** | Read, annotate, and interrogate individual papers. | 12 |
 | **Synthesize** | Combine findings across papers into themes. | 30 |
 | **Cite-check** | Verify citations and claims against the sources. | 11 |
-| **Write** | Draft the prose. | 22 |
+| **Write** | Draft the prose. | 23 |
 | **Review** | Critique a draft before a human reviewer does. | 10 |
 
 The distribution is lopsided: **36 tools help you search**, but only **4 help you screen** and **10 help you extract**. The ecosystem is thickest where the work is easiest to automate and thinnest in the middle of a real review — which is worth knowing before you assume a tool exists for your bottleneck.
@@ -222,6 +222,7 @@ _Draft the prose._
 | [academic-writing-agents](https://github.com/andrehuang/academic-writing-agents) | 266 | 🟡 | MIT | Review |
 | [AutoSurveyGPT](https://github.com/a554b554/AutoSurveyGPT) | 156 | 🔴 | MIT | Search, Synthesize |
 | [LitLLM](https://github.com/LitLLM/LitLLM) | 54 | 🟡 | Apache-2.0 | Search, Synthesize |
+| [martllm-mcp](https://github.com/AL-Global-Org/martllm-mcp-local) | niche | ❔ | — | — |
 
 ## Review
 
